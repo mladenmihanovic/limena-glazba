@@ -110,6 +110,15 @@ https://slobodnadalmacija.hr/split-i-zupanija/split/splicani-praznik-proveli-na-
 
 ---
 
+## Kolo sv. Tripuna u čast sv. Dujma
+**Datum:** 07.05.2025
+
+**Link:** https://www.facebook.com/limenaglazba.zrnovnica/posts/pfbid02PiMKYx9beMVsfCBNa95ybzZ9JmLVoxRJTZyAfRS3naA8Q3KbZxrj5HUQUSjBo4del
+
+**Link_Mediji:**
+
+---
+
 ## Koncert na Sudamju uz premijernu gudačkog kvinteta
 **Datum:** 04.05.2025
 
