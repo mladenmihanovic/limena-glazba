@@ -11,7 +11,7 @@
 
 ---
 
-## Večeras nastup, nema slobodnih ulaznica
+## Božićni koncert u Hrvatskom domu
 **Datum:** 08.12.2025
 
 **Opis:** Svečani koncert Gradske glazbe „Stjepan Radić" Žrnovnica, održan 8. prosinca u koncertnoj dvorani Hrvatskog doma u Splitu, privukao je brojne ljubitelje glazbe.
@@ -20,7 +20,7 @@
 
 ---
 
-## Sviranje na groblju na Svih svetih
+## Sviranje na groblju na blagdan Svih svetih
 **Datum:** 01.11.2025
 
 **Opis:** Po starom običaju, na blagdan Svih svetih, glazba je svirala na mjesnom groblju nakon procesije i svete mise.
